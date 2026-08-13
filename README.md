@@ -1,3 +1,5 @@
+
+
 # CyberWaifuX
 (Copy from CyberWaifu)
 一个基于CyberWaifu开发的个人QQ机器人，可以进行人格设定，上下文语境结合，长期记忆链以及QQ说说的发送
@@ -42,7 +44,7 @@
 
 Python 版本：3.10.10
 为了保存记忆方便，我修改了原有的langchain库
-需要将项目中的langchain.rar解压覆盖至pyhton根目录下的\Lib\site-packages中
+需要将项目中的langchain.rar解压覆盖至python根目录下的\Lib\site-packages中
 
 #### QQ 机器人部署
 根据 [go-cqhttp 下载文档](https://docs.go-cqhttp.org/guide/quick_start.html#%E4%B8%8B%E8%BD%BD)，下载相应平台的可执行程序，并放入 `qqbot` 目录中
